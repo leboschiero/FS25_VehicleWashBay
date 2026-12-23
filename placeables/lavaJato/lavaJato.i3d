@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="lavaJato" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Blender Exporter" version="10.0.2"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="2" filename="$data/shaders/glowShader.xml"/>
+    <File fileId="3" filename="$data/shaders/psSubUVShader.xml"/>
+    <File fileId="4" filename="$data/maps/textures/shared/concreteGeneric_diffuse.png"/>
+    <File fileId="5" filename="$data/maps/textures/shared/concreteGeneric_normal.png"/>
+    <File fileId="6" filename="$data/maps/textures/shared/concreteGeneric_specular.png"/>
+    <File fileId="7" filename="$data/effects/smoke/smoke6x6_diffuse.png"/>
+    <File fileId="8" filename="$data/effects/smoke/smoke6x6_normal.png"/>
+    <File fileId="9" filename="$data/shared/default_specular.png"/>
+    <File fileId="10" filename="textures/lj_blue_diffuse.dds"/>
+    <File fileId="11" filename="textures/lj_blue_normal.dds"/>
+    <File fileId="12" filename="textures/lj_blue_specular.dds"/>
+    <File fileId="13" filename="textures/lj_metal_diffuse.dds"/>
+    <File fileId="14" filename="textures/lj_metal_normal.dds"/>
+    <File fileId="15" filename="textures/lj_metal_specular.dds"/>
+    <File fileId="16" filename="textures/lj_dark_diffuse.dds"/>
+    <File fileId="17" filename="textures/lj_dark_normal.dds"/>
+    <File fileId="18" filename="textures/lj_dark_specular.dds"/>
+    <File fileId="19" filename="textures/lj_roof_diffuse.dds"/>
+    <File fileId="20" filename="textures/lj_roof_normal.dds"/>
+    <File fileId="21" filename="textures/lj_roof_specular.dds"/>
+    <File fileId="22" filename="textures/lj_paint_diffuse.dds"/>
+    <File fileId="23" filename="textures/lj_paint_normal.dds"/>
+    <File fileId="24" filename="textures/lj_paint_specular.dds"/>
+    <File fileId="25" filename="textures/lj_bristle_diffuse.dds"/>
+    <File fileId="26" filename="textures/lj_bristle_normal.dds"/>
+    <File fileId="27" filename="textures/lj_bristle_specular.dds"/>
+    <File fileId="28" filename="textures/lj_terminal_diffuse.dds"/>
+    <File fileId="29" filename="textures/lj_terminal_normal.dds"/>
+    <File fileId="30" filename="textures/lj_terminal_specular.dds"/>
+    <File fileId="31" filename="textures/sign_diffuse.dds"/>
+    <File fileId="32" filename="textures/sign_normal.dds"/>
+    <File fileId="33" filename="textures/sign_specular.dds"/>
+    <File fileId="34" filename="textures/lampGreen_diffuse.dds"/>
+    <File fileId="35" filename="textures/lampRed_diffuse.dds"/>
+    <File fileId="36" filename="textures/screenIdle_diffuse.dds"/>
+    <File fileId="37" filename="textures/screenScan_diffuse.dds"/>
+    <File fileId="38" filename="textures/screenFoam_diffuse.dds"/>
+    <File fileId="39" filename="textures/screenBrush_diffuse.dds"/>
+    <File fileId="40" filename="textures/screenRinse_diffuse.dds"/>
+    <File fileId="41" filename="textures/screenDry_diffuse.dds"/>
+    <File fileId="42" filename="textures/waterSpray_diffuse.dds"/>
+    <File fileId="43" filename="textures/waterSpray_normal.dds"/>
+    <File fileId="44" filename="textures/waterSide_diffuse.dds"/>
+    <File fileId="45" filename="textures/waterSide_normal.dds"/>
+    <File fileId="46" filename="$data/shaders/snowHeapShader.xml"/>
+    <File fileId="47" filename="$data/maps/textures/shared/snow_diffuse.png"/>
+    <File fileId="48" filename="$data/maps/textures/shared/snow_normal.png"/>
+    <File fileId="49" filename="$data/maps/textures/shared/snow_specular.png"/>
+    <File fileId="50" filename="$data/shared/sparkles_normal.png"/>
+    <File fileId="51" filename="$data/shared/default_normal.png"/>
+  </Files>
+
+  <Materials>
+    <Material name="lj_emitter" materialId="1" diffuseColor="0.5 0.5 0.5 1">
+    </Material>
+    <Material name="lj_concrete" materialId="2" customShaderId="1">
+      <Texture fileId="4"/>
+      <Normalmap fileId="5"/>
+      <Glossmap fileId="6"/>
+    </Material>
+    <Material name="lj_paint" materialId="3" customShaderId="1">
+      <Texture fileId="22"/>
+      <Normalmap fileId="23"/>
+      <Glossmap fileId="24"/>
+    </Material>
+    <Material name="lj_metal" materialId="4" customShaderId="1">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="15"/>
+    </Material>
+    <Material name="lj_dark" materialId="5" customShaderId="1">
+      <Texture fileId="16"/>
+      <Normalmap fileId="17"/>
+      <Glossmap fileId="18"/>
+    </Material>
+    <Material name="lj_blue" materialId="6" customShaderId="1">
+      <Texture fileId="10"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+    </Material>
+    <Material name="lj_roof" materialId="7" customShaderId="1">
+      <Texture fileId="19"/>
+      <Normalmap fileId="20"/>
+      <Glossmap fileId="21"/>
+    </Material>
+    <Material name="lj_terminal" materialId="8" customShaderId="1">
+      <Texture fileId="28"/>
+      <Normalmap fileId="29"/>
+      <Glossmap fileId="30"/>
+    </Material>
+    <Material name="lj_bristle" materialId="9" customShaderId="1">
+      <Texture fileId="25"/>
+      <Normalmap fileId="26"/>
+      <Glossmap fileId="27"/>
+    </Material>
+    <Material name="lj_lampGreen" materialId="10" customShaderId="2">
+      <Texture fileId="34"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="1.0"/>
+    </Material>
+    <Material name="lj_lampRed" materialId="11" customShaderId="2">
+      <Texture fileId="35"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="1.0"/>
+    </Material>
+    <Material name="lj_screenIdle" materialId="12" customShaderId="2">
+      <Texture fileId="36"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_sign" materialId="13" customShaderId="1">
+      <Texture fileId="31"/>
+      <Normalmap fileId="32"/>
+      <Glossmap fileId="33"/>
+    </Material>
+    <Material name="lj_screenScan" materialId="14" customShaderId="2">
+      <Texture fileId="37"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_screenFoam" materialId="15" customShaderId="2">
+      <Texture fileId="38"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_screenBrush" materialId="16" customShaderId="2">
+      <Texture fileId="39"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_screenRinse" materialId="17" customShaderId="2">
+      <Texture fileId="40"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_screenDry" materialId="18" customShaderId="2">
+      <Texture fileId="41"/>
+      <Normalmap fileId="51"/>
+      <CustomParameter name="lightControl" value="0.6"/>
+    </Material>
+    <Material name="lj_spray" materialId="19" alphaBlending="true" customShaderId="3" customShaderVariation="subUV" shadingRate="4x4">
+      <Texture fileId="7"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="9"/>
+      <CustomParameter name="playScale" value="30 60 1 0"/>
+    </Material>
+    <Material name="lj_water" materialId="20" alphaBlending="true" customShaderId="3" customShaderVariation="subUV" shadingRate="4x4">
+      <Texture fileId="42"/>
+      <Normalmap fileId="43"/>
+      <Glossmap fileId="9"/>
+      <CustomParameter name="playScale" value="30 60 1 0"/>
+    </Material>
+    <Material name="lj_waterSide" materialId="21" alphaBlending="true" customShaderId="3" customShaderVariation="subUV" shadingRate="4x4">
+      <Texture fileId="44"/>
+      <Normalmap fileId="45"/>
+      <Glossmap fileId="9"/>
+      <CustomParameter name="playScale" value="30 60 1 0"/>
+    </Material>
+    <Material name="lj_snow" materialId="22" customShaderId="46">
+      <Custommap name="mSparklesNormal" fileId="50"/>
+      <Texture fileId="47"/>
+      <Normalmap fileId="48" bumpDepth="0.5"/>
+      <Glossmap fileId="49"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="lavaJato.i3d.shapes">
+  </Shapes>
+
+
+  <Dynamics>
+    <ParticleSystem name="waterSpray" dynamicId="18" type="sprite" rate="1.6" lifespan="750" maxCount="1300" speed="0.0042" speedRandom="0.0012" tangentSpeed="0.06" normalSpeed="1" damping="0.9992" spriteScaleX="0.42" spriteScaleY="0.42" spriteScaleXGain="0.0007" spriteScaleYGain="0.0007" blendFactor="0.45" blendInFactor="0.06" blendOutFactor="0.55" depthSort="true" textureAtlasSizeX="2" textureAtlasSizeY="2">
+      <Gravity force="0 -5 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="waterSide" dynamicId="31" type="sprite" rate="1.2" lifespan="650" maxCount="900" speed="0.0065" speedRandom="0.0015" tangentSpeed="0.05" normalSpeed="1" damping="0.9975" spriteScaleX="0.42" spriteScaleY="0.42" spriteScaleXGain="0.0007" spriteScaleYGain="0.0007" blendFactor="0.45" blendInFactor="0.06" blendOutFactor="0.6" depthSort="true" textureAtlasSizeX="2" textureAtlasSizeY="2">
+      <Gravity force="0 -3 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="foamSpray" dynamicId="16" type="sprite" rate="0.9" lifespan="1400" maxCount="1400" speed="0.0004" speedRandom="0.0003" tangentSpeed="0.05" normalSpeed="1" damping="0.995" spriteScaleX="0.34" spriteScaleY="0.34" spriteScaleXGain="0.0003" spriteScaleYGain="0.0003" blendFactor="0.95" blendInFactor="0.15" blendOutFactor="0.5" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.0003" deltaRotateMax="0.0003" textureAtlasSizeX="6" textureAtlasSizeY="6">
+      <Gravity force="0 -0.25 0"/>
+    </ParticleSystem>
+  </Dynamics>
+
+  <Scene>
+    <TransformGroup name="lavaJato" clipDistance="300" nodeId="1">
+      <TransformGroup name="visuals" nodeId="2">
+        <Shape name="buildingVis" shapeId="2" clipDistance="300" nodeId="3" castsShadows="true" receiveShadows="true" materialIds="2,3,4,5,6,7,8,5"/>
+        <Shape name="signs" shapeId="19" clipDistance="300" nodeId="4" castsShadows="false" receiveShadows="true" materialIds="13"/>
+        <TransformGroup name="winter" nodeId="70">
+          <Shape name="winterSnow" shapeId="20" clipDistance="120" nodeId="71" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x400"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="buildingCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nonRenderable="true" nodeId="5" castsShadows="false" receiveShadows="false" materialIds="1"/>
+      <TransformGroup name="gantry" translation="0 0 -8.6" nodeId="6">
+        <Shape name="gantryVis" shapeId="5" clipDistance="300" nodeId="7" castsShadows="true" receiveShadows="true" materialIds="6,5,4,8"/>
+        <Dynamic name="foamSpray" translation="0 0 -1.35" dynamicId="16" emitterShapeNodeId="9" clipDistance="150" nodeId="8" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="19">
+          <Shape name="foamSprayEmitter" shapeId="4" nodeId="9" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        </Dynamic>
+        <Dynamic name="waterSpray" translation="0 0 -1.35" dynamicId="18" emitterShapeNodeId="11" clipDistance="150" nodeId="10" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="20">
+          <Shape name="waterSprayEmitter" shapeId="4" nodeId="11" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        </Dynamic>
+        <Dynamic name="waterSide" translation="0 0 -1.35" dynamicId="31" emitterShapeNodeId="13" clipDistance="150" nodeId="12" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="21">
+          <Shape name="waterSideEmitter" shapeId="15" nodeId="13" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        </Dynamic>
+        <TransformGroup name="roofBrush" translation="0 5.25 0" nodeId="14">
+          <Shape name="roofBrushCarriage" shapeId="6" clipDistance="200" nodeId="15" castsShadows="true" receiveShadows="true" materialIds="6,5"/>
+          <TransformGroup name="roofBrushSpin" nodeId="16">
+            <Shape name="roofBrushBristles" shapeId="7" clipDistance="300" doubleSided="true" nodeId="17" castsShadows="true" receiveShadows="true" materialIds="9"/>
+            <Shape name="roofBrushCore" shapeId="8" clipDistance="120" nodeId="18" castsShadows="true" receiveShadows="true" materialIds="4"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="sideBrushL" translation="-3.3 0 1.15" nodeId="19">
+          <Shape name="sideBrushLCarriage" shapeId="9" clipDistance="200" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="6,5"/>
+          <TransformGroup name="sideBrushLSpin" nodeId="21">
+            <Shape name="sideBrushLBristles" shapeId="10" clipDistance="300" doubleSided="true" nodeId="22" castsShadows="true" receiveShadows="true" materialIds="9"/>
+            <Shape name="sideBrushLCore" shapeId="11" clipDistance="120" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="4"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="sideBrushR" translation="3.3 0 1.15" nodeId="24">
+          <Shape name="sideBrushRCarriage" shapeId="12" clipDistance="200" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="6,5"/>
+          <TransformGroup name="sideBrushRSpin" nodeId="26">
+            <Shape name="sideBrushRBristles" shapeId="13" clipDistance="300" doubleSided="true" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="9"/>
+            <Shape name="sideBrushRCore" shapeId="14" clipDistance="120" nodeId="28" castsShadows="true" receiveShadows="true" materialIds="4"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="dryer" translation="0 5.4 -0.75" nodeId="29">
+          <Shape name="dryerVis" shapeId="3" clipDistance="300" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="6,5"/>
+        </TransformGroup>
+        <TransformGroup name="beaconFront" translation="-2.5 6.17 1.72" nodeId="31"/>
+        <TransformGroup name="beaconRear" translation="2.5 6.17 -1.72" rotation="0 180 0" nodeId="32"/>
+      </TransformGroup>
+      <Shape name="lampRedOn" shapeId="17" visibility="false" clipDistance="150" nodeId="33" castsShadows="false" receiveShadows="true" materialIds="11"/>
+      <Shape name="lampGreenOn" shapeId="16" clipDistance="150" nodeId="34" castsShadows="false" receiveShadows="true" materialIds="10"/>
+      <TransformGroup name="screens" nodeId="35">
+        <Shape name="screenIdle" shapeId="18" clipDistance="80" nodeId="36" castsShadows="false" receiveShadows="true" materialIds="12"/>
+        <Shape name="screenScan" shapeId="18" visibility="false" clipDistance="80" nodeId="37" castsShadows="false" receiveShadows="true" materialIds="14"/>
+        <Shape name="screenFoam" shapeId="18" visibility="false" clipDistance="80" nodeId="38" castsShadows="false" receiveShadows="true" materialIds="15"/>
+        <Shape name="screenBrush" shapeId="18" visibility="false" clipDistance="80" nodeId="39" castsShadows="false" receiveShadows="true" materialIds="16"/>
+        <Shape name="screenRinse" shapeId="18" visibility="false" clipDistance="80" nodeId="40" castsShadows="false" receiveShadows="true" materialIds="17"/>
+        <Shape name="screenDry" shapeId="18" visibility="false" clipDistance="80" nodeId="41" castsShadows="false" receiveShadows="true" materialIds="18"/>
+      </TransformGroup>
+      <TransformGroup name="realLights" nodeId="42">
+        <TransformGroup name="realLightsLow" nodeId="43">
+          <Light name="pointLightLow1" translation="0 6.45 -5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="9" clipDistance="75" nodeId="44"/>
+          <Light name="pointLightLow2" translation="0 6.45 5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="9" clipDistance="75" nodeId="45"/>
+        </TransformGroup>
+        <TransformGroup name="realLightsHigh" nodeId="46">
+          <Light name="pointLightHigh1" translation="0 6.45 -7.5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="8" clipDistance="75" nodeId="47"/>
+          <Light name="pointLightHigh2" translation="0 6.45 -2.5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="8" clipDistance="75" nodeId="48"/>
+          <Light name="pointLightHigh3" translation="0 6.45 2.5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="8" clipDistance="75" nodeId="49"/>
+          <Light name="pointLightHigh4" translation="0 6.45 7.5" rotation="-90 0 0" type="point" color="0.44 0.4 0.4" emitDiffuse="true" emitSpecular="true" range="8" clipDistance="75" nodeId="50"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="terminalNode" translation="-5.25 1 10.8" nodeId="51"/>
+      <TransformGroup name="testAreaStart1" translation="-6 0 -11.2" nodeId="52">
+        <TransformGroup name="testAreaEnd1" translation="12 7.6 22.4" nodeId="53"/>
+      </TransformGroup>
+      <TransformGroup name="clearAreaStart1" translation="-6.1 0 -11.3" nodeId="54">
+        <TransformGroup name="clearAreaHeight1" translation="12.2 0 0" nodeId="55"/>
+        <TransformGroup name="clearAreaWidth1" translation="0 0 22.6" nodeId="56"/>
+      </TransformGroup>
+      <TransformGroup name="levelAreaStart1" translation="-6.2 0 -11.4" nodeId="57">
+        <TransformGroup name="levelAreaHeight1" translation="12.4 0 0" nodeId="58"/>
+        <TransformGroup name="levelAreaWidth1" translation="0 0 22.8" nodeId="59"/>
+      </TransformGroup>
+      <TransformGroup name="indoorAreaStart1" translation="-5.6 0 -11.1" nodeId="60">
+        <TransformGroup name="indoorAreaHeight1" translation="11.2 0 0" nodeId="61"/>
+        <TransformGroup name="indoorAreaWidth1" translation="0 0 22.2" nodeId="62"/>
+      </TransformGroup>
+      <TransformGroup name="lightLinks" nodeId="63">
+        <TransformGroup name="lightLink01" translation="0 6.85 -7.5" nodeId="64"/>
+        <TransformGroup name="lightLink02" translation="0 6.85 -2.5" nodeId="65"/>
+        <TransformGroup name="lightLink03" translation="0 6.85 2.5" nodeId="66"/>
+        <TransformGroup name="lightLink04" translation="0 6.85 7.5" nodeId="67"/>
+      </TransformGroup>
+      <TransformGroup name="mapPosition" nodeId="68"/>
+      <TransformGroup name="teleportNode" translation="-5.25 0 12.5" nodeId="69"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

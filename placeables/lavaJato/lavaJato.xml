@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="lavaJato">
+    <storeData>
+        <name>$l10n_storeItem_lavaJato</name>
+        <functions>
+            <function>$l10n_function_lavaJato</function>
+        </functions>
+        <image>placeables/lavaJato/store_lavaJato.dds</image>
+        <price>10000</price>
+        <dailyUpkeep>10</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>tools</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/lavaJato/lavaJato.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart1" endNode="testAreaEnd1" />
+        </testAreas>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart1" widthNode="clearAreaWidth1" heightNode="clearAreaHeight1" />
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart1" widthNode="levelAreaWidth1" heightNode="levelAreaHeight1" groundType="asphalt" />
+        </levelAreas>
+    </leveling>
+
+    <!-- area coberta: sem chuva/neve embaixo do telhado -->
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart1" widthNode="indoorAreaWidth1" heightNode="indoorAreaHeight1" />
+    </indoorAreas>
+
+    <hotspots>
+        <hotspot type="EXCLAMATION_MARK" linkNode="mapPosition" teleportNode="teleportNode" />
+    </hotspots>
+
+    <!-- luzes do teto: lampadas do jogo base, acendem sozinhas a noite -->
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="lightLink01" groupIndex="1" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="lightLink02" groupIndex="1" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="lightLink03" groupIndex="1" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="lightLink04" groupIndex="1" />
+
+        <realLights>
+            <low>
+                <light node="realLightsLow" groupIndex="1" />
+            </low>
+            <high>
+                <light node="realLightsHigh" groupIndex="1" />
+            </high>
+        </realLights>
+    </lights>
+
+    <tipOcclusionUpdateAreas />
+
+    <ai>
+        <updateAreas />
+    </ai>
+
+    <!--
+        Configuracao do lava-jato
+        washDuration    : duracao do ciclo completo em segundos (espuma + escovas + enxague + secagem)
+        feeOwnFarm      : custo de agua/energia que a fazenda dona paga por lavagem
+        feeOtherFarms   : quanto as outras fazendas pagam por lavagem; o valor vai para a fazenda dona
+        allowOtherFarms : false = so a fazenda dona pode usar
+        beacon          : giroflex do jogo base, montado em beaconFront e beaconRear
+    -->
+    <lavaJato washDuration="90" feeOwnFarm="50" feeOtherFarms="50" allowOtherFarms="true">
+        <beacon filename="$data/shared/assets/beaconLights/lizard/beaconLight01.i3d" />
+        <sounds>
+            <wash file="sounds/lavaJato_wash.ogg" linkNode="gantry" innerRadius="4" outerRadius="40" volumeScale="0.9" />
+            <brush file="sounds/lavaJato_brush.ogg" linkNode="roofBrush" innerRadius="4" outerRadius="35" volumeScale="0.9" />
+            <dryer file="sounds/lavaJato_dryer.ogg" linkNode="dryer" innerRadius="5" outerRadius="45" volumeScale="1.0" />
+            <motor file="sounds/lavaJato_motor.ogg" linkNode="gantry" innerRadius="3" outerRadius="25" volumeScale="0.35" />
+            <beep file="sounds/lavaJato_beep.ogg" linkNode="terminalNode" innerRadius="2" outerRadius="18" volumeScale="0.9" />
+        </sounds>
+    </lavaJato>
+
+    <i3dMappings>
+        <i3dMapping id="gantry" node="0>2" />
+        <i3dMapping id="foamSpray" node="0>2|1" />
+        <i3dMapping id="waterSpray" node="0>2|2" />
+        <i3dMapping id="waterSide" node="0>2|3" />
+        <i3dMapping id="roofBrush" node="0>2|4" />
+        <i3dMapping id="roofBrushSpin" node="0>2|4|1" />
+        <i3dMapping id="roofBrushBristles" node="0>2|4|1|0" />
+        <i3dMapping id="sideBrushL" node="0>2|5" />
+        <i3dMapping id="sideBrushLSpin" node="0>2|5|1" />
+        <i3dMapping id="sideBrushLBristles" node="0>2|5|1|0" />
+        <i3dMapping id="sideBrushR" node="0>2|6" />
+        <i3dMapping id="sideBrushRSpin" node="0>2|6|1" />
+        <i3dMapping id="sideBrushRBristles" node="0>2|6|1|0" />
+        <i3dMapping id="dryer" node="0>2|7" />
+        <i3dMapping id="beaconFront" node="0>2|8" />
+        <i3dMapping id="beaconRear" node="0>2|9" />
+        <i3dMapping id="lampRed" node="0>3" />
+        <i3dMapping id="lampGreen" node="0>4" />
+        <i3dMapping id="screenIdle" node="0>5|0" />
+        <i3dMapping id="screenScan" node="0>5|1" />
+        <i3dMapping id="screenFoam" node="0>5|2" />
+        <i3dMapping id="screenBrush" node="0>5|3" />
+        <i3dMapping id="screenRinse" node="0>5|4" />
+        <i3dMapping id="screenDry" node="0>5|5" />
+        <i3dMapping id="realLightsLow" node="0>6|0" />
+        <i3dMapping id="realLightsHigh" node="0>6|1" />
+        <i3dMapping id="terminalNode" node="0>7" />
+        <i3dMapping id="testAreaStart1" node="0>8" />
+        <i3dMapping id="testAreaEnd1" node="0>8|0" />
+        <i3dMapping id="clearAreaStart1" node="0>9" />
+        <i3dMapping id="clearAreaHeight1" node="0>9|0" />
+        <i3dMapping id="clearAreaWidth1" node="0>9|1" />
+        <i3dMapping id="levelAreaStart1" node="0>10" />
+        <i3dMapping id="levelAreaHeight1" node="0>10|0" />
+        <i3dMapping id="levelAreaWidth1" node="0>10|1" />
+        <i3dMapping id="indoorAreaStart1" node="0>11" />
+        <i3dMapping id="indoorAreaHeight1" node="0>11|0" />
+        <i3dMapping id="indoorAreaWidth1" node="0>11|1" />
+        <i3dMapping id="lightLink01" node="0>12|0" />
+        <i3dMapping id="lightLink02" node="0>12|1" />
+        <i3dMapping id="lightLink03" node="0>12|2" />
+        <i3dMapping id="lightLink04" node="0>12|3" />
+        <i3dMapping id="mapPosition" node="0>13" />
+        <i3dMapping id="teleportNode" node="0>14" />
+    </i3dMappings>
+</placeable>

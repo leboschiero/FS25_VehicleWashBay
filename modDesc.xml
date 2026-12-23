@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="117">
+    <author>Boschiero</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Vehicle Wash Bay</en>
+        <de>Fahrzeug-Waschanlage</de>
+        <br>Lava-Jato Agrícola</br>
+        <pt>Lava-Jato Agrícola</pt>
+        <es>Lavadero Agrícola</es>
+        <fr>Station De Lavage Agricole</fr>
+    </title>
+    <description>
+        <en><![CDATA[Covered wash bay with a rollover gantry: foam, rotating brushes, rinse and dryer.
+
+Category: Miscellaneous
+Price: $10,000
+Daily upkeep: $10
+
+Functions:
+- Construction mode > Buildings > Tools
+- Park a vehicle or a complete combination (up to 20 m) on the lane, stop it and press R (Activate) at the terminal or inside the cab to start or stop the wash
+- Sensors measure the combination first; the roof brush, both side brushes and the roof dryer follow its contour on every pass
+- Wash cycle (about 90 s): measuring, foam, brushes, rinse, drying
+- Max. height 4.65 m, max. width 5.9 m (fold implements and headers)
+- Multiplayer: the farm that places it owns it; every other farm can use it
+- Wash cost: $50 per wash (water and power); when another farm uses it, the $50 goes to the owner (adjustable in the placeable XML)
+- Traffic lights, beacons, terminal display for each phase, night lights, roof keeps rain out]]></en>
+        <de><![CDATA[Überdachter Waschplatz mit Portalwaschanlage: Schaum, rotierende Bürsten, Spülen und Trockner.
+
+Shopkategorie: Diverses
+Preis: 10.000€
+Täglicher Unterhalt: 10€
+
+Funktionen:
+- Baumodus > Gebäude > Werkzeuge
+- Fahrzeug oder komplettes Gespann (bis 20 m) auf die Spur stellen, anhalten und am Terminal oder in der Kabine R (Aktivieren) drücken, um die Wäsche zu starten oder abzubrechen
+- Sensoren vermessen zuerst das Gespann; Dachbürste, beide Seitenbürsten und der Dachtrockner folgen bei jeder Fahrt der Kontur
+- Waschzyklus (ca. 90 s): Vermessen, Schaum, Bürsten, Spülen, Trocknen
+- Max. Höhe 4,65 m, max. Breite 5,9 m (Geräte und Schneidwerke einklappen)
+- Mehrspieler: Der Hof, der ihn platziert, besitzt ihn; alle anderen Höfe können ihn nutzen
+- Waschkosten: 50€ pro Wäsche (Wasser und Strom); nutzt ein anderer Hof die Anlage, gehen die 50€ an den Besitzer (in der Placeable-XML einstellbar)
+- Ampeln, Rundumleuchten, Terminal-Anzeige je Phase, Nachtbeleuchtung, Dach hält den Regen ab]]></de>
+        <br><![CDATA[Lava-jato coberto com pórtico de rolagem: espuma, escovas giratórias, enxágue e secador.
+
+Categoria: Diversos
+Preço: R$ 10.000
+Manutenção diária: R$ 10
+
+Funções:
+- Modo construção > Construções > Ferramentas
+- Estacione um veículo ou um conjunto completo (até 20 m) na pista, pare e aperte R (Ativar) no terminal ou dentro da cabine para iniciar ou parar a lavagem
+- Os sensores medem o conjunto primeiro; a escova de teto, as duas escovas laterais e o secador acompanham o contorno a cada passada
+- Ciclo de lavagem (cerca de 90 s): medição, espuma, escovas, enxágue, secagem
+- Altura máx. 4,65 m, largura máx. 5,9 m (feche implementos e plataformas)
+- Multiplayer: a fazenda que coloca é a dona; todas as outras fazendas podem usar
+- Custo da lavagem: R$ 50 por lavagem (água e energia); quando outra fazenda usa, os R$ 50 vão para o dono (ajustável no XML do placeable)
+- Semáforos, giroflex, painel no terminal para cada fase, luzes à noite, telhado protege da chuva]]></br>
+        <pt><![CDATA[Estação de lavagem coberta com pórtico móvel: espuma, escovas rotativas, enxaguamento e secagem.
+
+Categoria: Diversos
+Preço: 10.000 €
+Manutenção diária: 10 €
+
+Funções:
+- Modo de construção > Edifícios > Ferramentas
+- Estacione um veículo ou um conjunto completo (até 20 m) na pista, pare e prima R (Ativar) no terminal ou na cabina para iniciar ou interromper a lavagem
+- Os sensores medem primeiro o conjunto; a escova do tejadilho, as escovas laterais e o secador seguem o contorno em cada passagem
+- Ciclo (cerca de 90 s): medição, espuma, escovas, enxaguamento, secagem
+- Altura máx. 4,65 m, largura máx. 5,9 m (recolha alfaias e barras de corte)
+- Multijogador: a quinta que a coloca é a proprietária; as restantes quintas podem utilizá-la
+- Custo da lavagem: 50 € por lavagem (água e energia); quando outra quinta a utiliza, os 50 € vão para o proprietário (ajustável no XML)]]></pt>
+        <es><![CDATA[Túnel de lavado cubierto con pórtico móvil: espuma, cepillos giratorios, aclarado y secado.
+
+Categoría: Varios
+Precio: 10.000 €
+Mantenimiento diario: 10 €
+
+Funciones:
+- Modo construcción > Edificios > Herramientas
+- Aparca un vehículo o un conjunto completo (hasta 20 m) en la pista, detenlo y pulsa R (Activar) en el terminal o en la cabina para iniciar o detener el lavado
+- Los sensores miden primero el conjunto; el cepillo de techo, los cepillos laterales y el secador siguen su contorno en cada pasada
+- Ciclo (unos 90 s): medición, espuma, cepillos, aclarado, secado
+- Altura máx. 4,65 m, anchura máx. 5,9 m (pliega aperos y cabezales)
+- Multijugador: la granja que lo coloca es la propietaria; las demás granjas pueden usarlo
+- Coste del lavado: 50 € por lavado (agua y electricidad); cuando otra granja lo usa, los 50 € van al propietario (ajustable en el XML)]]></es>
+        <fr><![CDATA[Station de lavage couverte avec portique roulant : mousse, brosses rotatives, rinçage et séchage.
+
+Catégorie : Divers
+Prix : 10 000 €
+Entretien quotidien : 10 €
+
+Fonctions :
+- Mode construction > Bâtiments > Outils
+- Garez un véhicule ou un attelage complet (jusqu'à 20 m) sur la piste, arrêtez-le et appuyez sur R (Activer) au terminal ou dans la cabine pour lancer ou arrêter le lavage
+- Des capteurs mesurent d'abord l'attelage ; la brosse de toit, les brosses latérales et le sécheur suivent son contour à chaque passage
+- Cycle (environ 90 s) : mesure, mousse, brosses, rinçage, séchage
+- Hauteur max. 4,65 m, largeur max. 5,9 m (repliez outils et barres de coupe)
+- Multijoueur : la ferme qui la pose en est propriétaire ; toutes les autres peuvent l'utiliser
+- Coût du lavage : 50 € par lavage (eau et électricité) ; quand une autre ferme l'utilise, les 50 € reviennent au propriétaire (réglable dans le XML)]]></fr>
+    </description>
+    <iconFilename>icon_lavaJato.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <placeableSpecializations>
+        <specialization name="lavaJato" className="PlaceableLavaJato" filename="scripts/PlaceableLavaJato.lua" />
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <type name="lavaJato" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="lavaJato" />
+        </type>
+    </placeableTypes>
+
+    <storeItems>
+        <storeItem xmlFilename="placeables/lavaJato/lavaJato.xml" />
+    </storeItems>
+
+    <l10n>
+        <text name="storeItem_lavaJato">
+            <en>Vehicle Wash Bay</en><de>Waschplatz</de><br>Lava-Jato</br><pt>Lava-Jato</pt><es>Túnel de lavado</es><fr>Station de lavage</fr>
+        </text>
+        <text name="function_lavaJato">
+            <en>Washes vehicles and combinations up to 20 m. Usable by all farms.</en>
+            <de>Wäscht Fahrzeuge und Gespanne bis 20 m. Nutzbar für alle Höfe.</de>
+            <br>Lava veículos e conjuntos de até 20 m. Pode ser usado por todas as fazendas.</br>
+            <pt>Lava veículos e conjuntos até 20 m. Pode ser usado por todas as quintas.</pt>
+            <es>Lava vehículos y conjuntos de hasta 20 m. Lo pueden usar todas las granjas.</es>
+            <fr>Lave véhicules et attelages jusqu'à 20 m. Utilisable par toutes les fermes.</fr>
+        </text>
+        <text name="lavaJato_action_start">
+            <en>Start wash</en><de>Wäsche starten</de><br>Iniciar lavagem</br><pt>Iniciar lavagem</pt><es>Iniciar lavado</es><fr>Lancer le lavage</fr>
+        </text>
+        <text name="lavaJato_action_stop">
+            <en>Stop wash</en><de>Wäsche abbrechen</de><br>Parar lavagem</br><pt>Parar lavagem</pt><es>Detener lavado</es><fr>Arrêter le lavage</fr>
+        </text>
+        <text name="lavaJato_msg_noVehicle">
+            <en>No vehicle on the wash lane</en><de>Kein Fahrzeug auf dem Waschplatz</de><br>Nenhum veículo na pista de lavagem</br><pt>Nenhum veículo na pista de lavagem</pt><es>No hay ningún vehículo en la pista de lavado</es><fr>Aucun véhicule sur la piste de lavage</fr>
+        </text>
+        <text name="lavaJato_msg_multi">
+            <en>Only one vehicle or combination at a time</en><de>Nur ein Fahrzeug oder Gespann gleichzeitig</de><br>Apenas um veículo ou conjunto por vez</br><pt>Apenas um veículo ou conjunto de cada vez</pt><es>Solo un vehículo o conjunto a la vez</es><fr>Un seul véhicule ou attelage à la fois</fr>
+        </text>
+        <text name="lavaJato_msg_moving">
+            <en>Stop the vehicle before washing</en><de>Fahrzeug vor dem Waschen anhalten</de><br>Pare o veículo antes de lavar</br><pt>Pare o veículo antes de lavar</pt><es>Detén el vehículo antes de lavar</es><fr>Arrêtez le véhicule avant le lavage</fr>
+        </text>
+        <text name="lavaJato_msg_outside">
+            <en>Park the whole combination inside the wash lane (max. 20 m)</en><de>Das ganze Gespann muss auf dem Waschplatz stehen (max. 20 m)</de><br>Posicione o conjunto inteiro dentro da pista de lavagem (máx. 20 m)</br><pt>Posicione o conjunto inteiro dentro da pista de lavagem (máx. 20 m)</pt><es>Coloca todo el conjunto dentro de la pista (máx. 20 m)</es><fr>Placez tout l'attelage sur la piste de lavage (max. 20 m)</fr>
+        </text>
+        <text name="lavaJato_msg_busy">
+            <en>The wash bay is in use</en><de>Der Waschplatz ist belegt</de><br>O lava-jato está ocupado</br><pt>O lava-jato está ocupado</pt><es>El túnel de lavado está ocupado</es><fr>La station de lavage est occupée</fr>
+        </text>
+        <text name="lavaJato_msg_noMoney">
+            <en>Not enough money for the wash</en><de>Nicht genug Geld für die Wäsche</de><br>Dinheiro insuficiente para a lavagem</br><pt>Dinheiro insuficiente para a lavagem</pt><es>No hay dinero suficiente para el lavado</es><fr>Pas assez d'argent pour le lavage</fr>
+        </text>
+        <text name="lavaJato_msg_notAllowed">
+            <en>Only the owning farm can use this wash bay</en><de>Nur der Besitzer-Hof darf diesen Waschplatz nutzen</de><br>Somente a fazenda dona pode usar este lava-jato</br><pt>Somente a quinta dona pode usar este lava-jato</pt><es>Solo la granja propietaria puede usar este túnel</es><fr>Seule la ferme propriétaire peut utiliser cette station</fr>
+        </text>
+        <text name="lavaJato_msg_noAccess">
+            <en>You are not allowed to wash this vehicle</en><de>Du darfst dieses Fahrzeug nicht waschen</de><br>Você não tem permissão para lavar este veículo</br><pt>Não tem permissão para lavar este veículo</pt><es>No tienes permiso para lavar este vehículo</es><fr>Vous n'avez pas le droit de laver ce véhicule</fr>
+        </text>
+        <text name="lavaJato_msg_left">
+            <en>Wash stopped: the vehicle left the lane</en><de>Wäsche abgebrochen: Fahrzeug hat den Platz verlassen</de><br>Lavagem interrompida: o veículo saiu da pista</br><pt>Lavagem interrompida: o veículo saiu da pista</pt><es>Lavado detenido: el vehículo salió de la pista</es><fr>Lavage interrompu : le véhicule a quitté la piste</fr>
+        </text>
+        <text name="lavaJato_msg_stopped">
+            <en>Wash stopped</en><de>Wäsche abgebrochen</de><br>Lavagem interrompida</br><pt>Lavagem interrompida</pt><es>Lavado detenido</es><fr>Lavage interrompu</fr>
+        </text>
+        <text name="lavaJato_msg_done">
+            <en>Wash finished!</en><de>Wäsche beendet!</de><br>Lavagem concluída!</br><pt>Lavagem concluída!</pt><es>¡Lavado terminado!</es><fr>Lavage terminé !</fr>
+        </text>
+        <text name="lavaJato_msg_doneFee">
+            <en>Wash finished! Cost: %s</en><de>Wäsche beendet! Kosten: %s</de><br>Lavagem concluída! Custo: %s</br><pt>Lavagem concluída! Custo: %s</pt><es>¡Lavado terminado! Coste: %s</es><fr>Lavage terminé ! Coût : %s</fr>
+        </text>
+        <text name="lavaJato_msg_spectator">
+            <en>Join a farm to use the wash bay</en><de>Tritt einem Hof bei, um den Waschplatz zu nutzen</de><br>Entre em uma fazenda para usar o lava-jato</br><pt>Entre numa quinta para usar o lava-jato</pt><es>Únete a una granja para usar el túnel de lavado</es><fr>Rejoignez une ferme pour utiliser la station</fr>
+        </text>
+        <text name="lavaJato_msg_tooHigh">
+            <en>Too high for the wash bay (max. 4.65 m)</en><de>Zu hoch für den Waschplatz (max. 4,65 m)</de><br>Alto demais para o lava-jato (máx. 4,65 m)</br><pt>Demasiado alto para o lava-jato (máx. 4,65 m)</pt><es>Demasiado alto para el túnel (máx. 4,65 m)</es><fr>Trop haut pour la station (max. 4,65 m)</fr>
+        </text>
+        <text name="lavaJato_msg_tooWide">
+            <en>Too wide (max. 5.9 m) - fold the implement or use a header trailer</en><de>Zu breit (max. 5,9 m) - Gerät einklappen oder Schneidwerkswagen nutzen</de><br>Largo demais (máx. 5,9 m) - feche o implemento ou use a carreta da plataforma</br><pt>Demasiado largo (máx. 5,9 m) - feche a alfaia ou use o carro da plataforma</pt><es>Demasiado ancho (máx. 5,9 m) - pliega el apero o usa el carro de corte</es><fr>Trop large (max. 5,9 m) - repliez l'outil ou utilisez le chariot de coupe</fr>
+        </text>
+    </l10n>
+</modDesc>
